@@ -6,3 +6,11 @@
 .brand-light{display:inline-flex;background:#fff;padding:7px 10px;border-radius:4px}
 .brand-light img{width:220px;max-height:50px;filter:none}
 @media(max-width:560px){.brand img{width:165px;max-height:40px}.brand-light img{width:185px;max-height:44px}}
+
+/* Reliable text-and-emblem brand lockup */
+.brand span{display:inline;color:var(--blue)}
+.brand img{width:38px;height:38px;object-fit:contain}
+.brand-light{background:transparent;padding:0}
+.brand-light img{width:42px;height:42px;max-height:none;padding:4px;background:#fff;border-radius:4px;filter:none}
+.brand-light span{color:#fff}
+@media(max-width:560px){.brand img{width:33px;height:33px}.brand-light img{width:38px;height:38px;max-height:none}}
